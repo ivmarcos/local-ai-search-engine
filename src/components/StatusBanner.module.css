@@ -1,0 +1,44 @@
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: #fef3cd;
+  border: 1px solid #ffc107;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.content strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #856404;
+}
+
+.content p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #856404;
+}
+
+.content a {
+  color: #533f03;
+  text-decoration: underline;
+}
+
+.content code {
+  padding: 0.15rem 0.4rem;
+  font-family: 'SF Mono', Monaco, monospace;
+  font-size: 0.85em;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+}
